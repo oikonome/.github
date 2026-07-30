@@ -28,6 +28,15 @@ checking so you don't have to open an app — and it all runs on hardware you ow
 - **[Live demo](https://demo.oikonome.com)** — a full instance with synthetic data, credentials pre-filled, reset hourly
 - **[oikonome.com](https://oikonome.com)** — project home
 
+### Support the project
+
+Self-hosting is free forever — no feature gates, no telemetry, nothing held
+back. If it's useful and you'd like to help keep it that way,
+**[oikonome.com/donate](https://oikonome.com/donate)** takes one-time gifts
+(pick your amount) or a small monthly amount, through our own checkout — no
+platform cut, no account to create. Donations buy no features and aren't
+required for anything.
+
 ---
 
 **Status: private beta, under active development.** A budgeting tool, not a
