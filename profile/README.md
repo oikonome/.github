@@ -6,6 +6,12 @@
 
 <p align="center"><b>Self-hosted personal &amp; family finance that emails you one honest answer every morning: are you on budget?</b></p>
 
+<p align="center">
+  <a href="https://github.com/oikonome/oikonome"><img src="https://img.shields.io/badge/source-GitHub-24292f" alt="Source" /></a>
+  <a href="https://github.com/oikonome/oikonome/releases"><img src="https://img.shields.io/github/v/release/oikonome/oikonome?label=release&color=2ea44f" alt="Latest release" /></a>
+  <a href="https://oikonome.com/donate"><img src="https://img.shields.io/badge/donate-%E2%99%A5-e05d7c" alt="Donate" /></a>
+</p>
+
 ---
 
 Oikonome pulls your accounts, spending, recurring bills, and net worth into one
