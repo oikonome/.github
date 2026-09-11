@@ -38,9 +38,10 @@ checking so you don't have to open an app — and it all runs on hardware you ow
 
 ### Take part
 
-- **[Issues](https://github.com/oikonome/oikonome/issues)** — bugs and feature requests; a 👍 on an issue is a vote
+- **[Discussions](https://github.com/oikonome/oikonome/discussions)** — questions, setup help, ideas, show and tell
+- **[Issues](https://github.com/oikonome/oikonome/issues)** — bugs and concrete feature requests; a 👍 on an issue is a vote
 - **[Contributing guide](https://github.com/oikonome/oikonome/blob/main/CONTRIBUTING.md)** and **[security policy](https://github.com/oikonome/oikonome/blob/main/SECURITY.md)** — report vulnerabilities privately
-- **[oikonome.com/support](https://oikonome.com/support)** — setup help and questions
+- **[oikonome.com/support](https://oikonome.com/support)** — anything about a hosted account, privately
 
 ### Support the project
 
