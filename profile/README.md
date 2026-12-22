@@ -4,15 +4,24 @@
 
 <h1 align="center">Oikonome</h1>
 
-<p align="center"><b>Self-hosted personal &amp; family finance that emails you one honest answer every morning: are you on budget?</b></p>
+<p align="center"><b>Open-source software you run yourself. No ads, no data selling, no telemetry.</b></p>
 
-<p align="center">
+Two projects live here:
+
+| Project | What it is | Links |
+|---|---|---|
+| **[Oikonome](https://github.com/oikonome/oikonome)** | Self-hosted personal and family finance that emails you one honest answer every morning: are you on budget? | [oikonome.com](https://oikonome.com) · [demo](https://demo.oikonome.com) |
+| **[Hodegos](https://github.com/oikonome/hodegos)** | Free Android app (GPL-3.0) that puts your own clock, speedometer, weather, photo and turn-by-turn directions on a KYMCO Noodoe scooter dash. Independent project, not affiliated with KYMCO. | [hodegos.oikonome.com](https://hodegos.oikonome.com) · [Google Play](https://play.google.com/store/apps/details?id=com.oikonome.hodegos) |
+
+---
+
+## Oikonome
+
+<p>
   <a href="https://github.com/oikonome/oikonome"><img src="https://img.shields.io/badge/source-GitHub-24292f" alt="Source" /></a>
   <a href="https://github.com/oikonome/oikonome/releases"><img src="https://img.shields.io/github/v/release/oikonome/oikonome?label=release&color=2ea44f" alt="Latest release" /></a>
   <a href="https://oikonome.com/donate"><img src="https://img.shields.io/badge/donate-%E2%99%A5-e05d7c" alt="Donate" /></a>
 </p>
-
----
 
 Oikonome pulls your accounts, spending, recurring bills, and net worth into one
 place and boils it down to a single plain email each day. The tool does the
@@ -54,7 +63,25 @@ required for anything.
 
 ---
 
-**Status: live, under active development.** A budgeting tool, not a system
+## Hodegos
+
+Hodegos connects an Android phone to the dash of a scooter with a KYMCO Noodoe dash, over Bluetooth, and keeps
+working without the maker's app or service.
+
+- **Dash screens you choose.** Clock, speedometer, weather or your own photo, each in three designs.
+- **Turn-by-turn directions.** From Google Maps on your phone, or inside Hodegos with OpenStreetMap data and
+  offline maps.
+- **Calls, texts and notifications** on the dash, and **Find my scooter** for where you parked.
+- **Private.** No account, no advertising, no analytics; what it stores stays on the phone.
+
+**[Google Play](https://play.google.com/store/apps/details?id=com.oikonome.hodegos)** ·
+**[Source code](https://github.com/oikonome/hodegos)** (GPL-3.0) ·
+**[hodegos.oikonome.com](https://hodegos.oikonome.com)** ·
+**[Donate](https://hodegos.oikonome.com/donate/)** · hodegos@oikonome.com
+
+---
+
+**Oikonome status: live, under active development.** A budgeting tool, not a system
 of record — keep your own records. Licensed
 [FSL-1.1-ALv2](https://github.com/oikonome/oikonome/blob/main/LICENSE.md):
 use, modify and self-host freely; each release becomes Apache-2.0 two years
